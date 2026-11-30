@@ -2,7 +2,7 @@
 
 Team project behind the IEEE ICCRTEE 2025 paper "MyMedAdvisor Using Machine Learning" ([IEEE Xplore](PASTE_IEEE_LINK)). The system predicts a likely disease from symptoms and lists related medicines.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/k-s-balaji/MyMedAdvisor/blob/main/MyMedAdvisor_Final.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/k-s-balaji/MyMedAdvisor/blob/main/MyMedAdvisor_Using_Machine_Learning.ipynb)
 
 ## Team and contributions
 
@@ -11,7 +11,7 @@ Team project behind the IEEE ICCRTEE 2025 paper "MyMedAdvisor Using Machine Lear
 | **Balaji K S** | Contributed to the development and implementation of Random Forest, SVM and Gradient Boosting classifiers for disease prediction. Evaluated and compared them using accuracy, precision, recall and F1-score (Steps 3–4 of the notebook). |
 | **Ajay Kumar P** | Data preparation: loaded and cleaned the medicine data, applied NLP preprocessing (punctuation and stop-word removal, stemming), handled missing values and encoded symptoms into binary features (Steps 1–2 of the notebook). |
 
-The paper has additional co-authors, listed on [IEEE Xplore](PASTE_IEEE_LINK).
+The paper has additional co-authors, listed on [IEEE Xplore](https://ieeexplore.ieee.org/document/11053111).
 
 ## Pipeline (notebook steps)
 1. Data loading
