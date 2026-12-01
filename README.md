@@ -8,7 +8,8 @@ Team project behind the IEEE ICCRTEE 2025 paper "MyMedAdvisor Using Machine Lear
 
 | Member | Contribution |
 |---|---|
-| **Balaji K S** | Contributed to the development and implementation of Random Forest, SVM and Gradient Boosting classifiers for disease prediction. Evaluated and compared them using accuracy, precision, recall and F1-score (Steps 3–4 of the notebook). |
+| **Balaji K S** | Built and trained Random Forest, Support Vector Machine (SVM), and Gradient Boosting classifiers on a 70/30
+train-test split for symptom-based disease prediction across 50 diseases and 620 symptom features.|
 | **Ajay Kumar P** | Data preparation: loaded and cleaned the medicine data, applied NLP preprocessing (punctuation and stop-word removal, stemming), handled missing values and encoded symptoms into binary features (Steps 1–2 of the notebook). |
 
 The paper has additional co-authors, listed on [IEEE Xplore](https://ieeexplore.ieee.org/document/11053111).
