@@ -2,7 +2,7 @@
 
 Team project behind the IEEE ICCRTEE 2025 paper "MyMedAdvisor Using Machine Learning" ([IEEE Xplore](PASTE_IEEE_LINK)). The system predicts a likely disease from symptoms and lists related medicines.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/k-s-balaji/MyMedAdvisor/blob/main/MyMedAdvisor_Using_Machine_Learning.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/k-s-balaji/MyMedAdvisor_Using_Machine_Learning/blob/main/MyMedAdvisor_Using_Machine_Learning.ipynb)
 
 ## Team and contributions
 
